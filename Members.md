@@ -137,11 +137,4 @@ Our lab brings together students who are interested in semiconductor fabrication
     <p><a href="mailto:b15h06031@ntu.edu.tw">b15h06031@ntu.edu.tw</a></p>
   </div>
 
-  <div class="member-card">
-    <img src="{{ '/assets/images/members/aleck-ni.jpg' | relative_url }}" alt="Aleck Ni" class="member-photo">
-    <h3>Aleck Ni</h3>
-    <p class="member-name-zh">倪咸安</p>
-    <p><a href="mailto:aleckni2003@gmail.com">aleckni2003@gmail.com</a></p>
-  </div>
-
 </div>
