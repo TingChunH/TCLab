@@ -33,24 +33,6 @@ Our lab brings together students who are interested in semiconductor fabrication
   </div>
 
   <div class="member-card">
-    <img src="{{ '/assets/images/members/jimmy.jpg' | relative_url }}" alt="Jimmy Chen" class="member-photo">
-    <h3>Jimmy Chen</h3>
-    <p class="member-name-zh">陳柏綱</p>
-    <p class="member-role">Master's Student</p>
-    <p></p>
-    <p><a href="mailto:1026jimmychen@gmail.com">1026jimmychen@gmail.com</a></p>
-  </div>
-
-  <div class="member-card">
-    <img src="{{ '/assets/images/members/neil-yang.jpg' | relative_url }}" alt="Neil Yang" class="member-photo">
-    <h3>Neil Yang</h3>
-    <p class="member-name-zh">楊愷樂</p>
-    <p class="member-role">Master's Student</p>
-    <p></p>
-    <p><a href="mailto:D1327102@cgu.edu.tw">D1327102@cgu.edu.tw</a></p>
-  </div>
-
-  <div class="member-card">
     <img src="{{ '/assets/images/members/wei-chih-chen.jpg' | relative_url }}" alt="Wei-Chih Chen" class="member-photo">
     <h3>Wei-Chih Chen</h3>
     <p class="member-name-zh">陳韋智</p>
