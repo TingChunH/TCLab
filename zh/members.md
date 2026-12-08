@@ -67,6 +67,19 @@ permalink: /zh/members/
 <div class="member-grid">
 
   <div class="member-card">
+    <img src="{{ '/assets/images/members/nguyen-the-trung.jpg' | relative_url }}" alt="Nguyen The Trung" class="member-photo">
+    <h3>Nguyen The Trung</h3>
+    <p class="member-name-zh">陳世忠</p>
+    <p><a href="mailto:b15h06031@ntu.edu.tw">b15h06031@ntu.edu.tw</a></p>
+  </div>
+
+  <div class="member-card">
+    <img src="{{ '/assets/images/members/omer-faruk.jpg' | relative_url }}" alt="Omer Faruk" class="member-photo">
+    <h3>Omer Faruk</h3>
+    <p><a href="mailto:omerfarukkuscu00@gmail.com">omerfarukkuscu00@gmail.com</a></p>
+  </div>
+
+  <div class="member-card">
     <img src="{{ '/assets/images/members/gary-wu.jpg' | relative_url }}" alt="Gary Wu" class="member-photo">
     <h3>Gary Wu</h3>
     <p class="member-name-zh">吳睿軒</p>
@@ -128,13 +141,6 @@ permalink: /zh/members/
     <p class="member-name-zh">魏伯承</p>
     <p></p>
     <p><a href="mailto:b1227242@cgu.edu.tw">b1227242@cgu.edu.tw</a></p>
-  </div>
-
-  <div class="member-card">
-    <img src="{{ '/assets/images/members/nguyen-the-trung.jpg' | relative_url }}" alt="Nguyen The Trung" class="member-photo">
-    <h3>Nguyen The Trung</h3>
-    <p class="member-name-zh">陳世忠</p>
-    <p><a href="mailto:b15h06031@ntu.edu.tw">b15h06031@ntu.edu.tw</a></p>
   </div>
 
 </div>
